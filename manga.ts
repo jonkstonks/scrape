@@ -8,7 +8,7 @@
                 ||----w |
                 ||     ||
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Johanna O - KTA25
+Johanna O / KTA25
 */
 
 import fs from "fs";
@@ -42,7 +42,7 @@ for (let chapter = START_CHAPTER; chapter <= END_CHAPTER; chapter++) {
         fs.writeFileSync(cacheFile, html);
     }
 
-    const $ = cheerio.load(html);// Peab arvestama sellega, et erinevatel m// Peab arvestama sellega, et erinevatel mangadel voib olla erinev URL struktuurangadel voib olla erinev URL struktuur
+    const $ = cheerio.load(html);
     const sources = $("img.wp-manga-chapter-img").toArray().map(img => $(img).attr("src")?.trim()).filter((src): src is string => !!src && /\d+\.(jpg|jpeg|png)$/i.test(src));
     if (!sources.length) { console.log(`No matching images found on chapter ${chapter}`); break; }
 
