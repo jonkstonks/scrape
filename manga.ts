@@ -1,3 +1,16 @@
+ /*
+ ____________
+< mm.. manga >
+ ------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Johanna O - KTA25
+*/
+
 import fs from "fs";
 import * as cheerio from "cheerio";
 
