@@ -1,6 +1,10 @@
-# scrapekt
+# scrape kodutöö
 
 Skript on mangaread.org-ist peatükkide kaupa manga allalaadimise automatiseerimiseks
+
+A script to automate chapter-by-chapter manga downloads from mangaread.org
+
+___
 
 To install dependencies:
 
